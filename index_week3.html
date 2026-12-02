@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boby Kumar Jaiswal | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Boby Kumar Jaiswal</h1>
+    <div class="header-actions">
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="theme-btn" type="button">Dark Mode</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-wrap">
+        <img src="https://via.placeholder.com/120/1b365d/ffffff?text=BKJ" alt="Profile avatar of Boby Kumar Jaiswal">
+        <p>
+          Hello! I am <strong>Boby Kumar Jaiswal</strong>, an M.Sc. Statistics student at Banaras Hindu University (BHU)
+          and a B.S. Data Science student at IIT Madras. I enjoy building clean web interfaces, data-driven applications,
+          and practical digital tools for local businesses and academic communities.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <ul>
+        <li>HTML5 &amp; Semantic Web Structure</li>
+        <li>CSS3, Flexbox &amp; Responsive Grid</li>
+        <li>JavaScript (DOM, Events &amp; Validation)</li>
+        <li>Python (pandas, NumPy, scikit-learn)</li>
+        <li>SQL, PostgreSQL &amp; Git/GitHub</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="projects-grid">
+        <article class="card">
+          <img src="https://via.placeholder.com/300x130/008080/ffffff?text=Kirana+Storefront" alt="Screenshot of Vijay Kirana Merchant online product catalog">
+          <h3>Vijay Kirana Web Catalog</h3>
+          <p>Static HTML &amp; CSS e-commerce storefront with WhatsApp order integration hosted on Netlify.</p>
+        </article>
+
+        <article class="card">
+          <img src="https://via.placeholder.com/300x130/1b365d/ffffff?text=Retail+Analytics" alt="Chart preview of Retail Data Science demand forecasting project">
+          <h3>Retail Demand Forecasting</h3>
+          <p>Python ETL pipeline and gradient boosting model predicting daily multi-store retail sales.</p>
+        </article>
+
+        <article class="card">
+          <img src="https://via.placeholder.com/300x130/475569/ffffff?text=Student+Survey" alt="Bar graph from College Student Leisure Activities statistical study">
+          <h3>Digital Leisure Survey Study</h3>
+          <p>Quantitative research project analyzing survey responses from 150 college students.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form id="contactForm" action="#" method="post" novalidate>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+
+        <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <button id="backToTop" type="button" aria-label="Back to top">&uarr; Top</button>
+
+  <footer>
+    <p>&copy; 2026 Boby Kumar Jaiswal | Interactive Portfolio Powered by Vanilla JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

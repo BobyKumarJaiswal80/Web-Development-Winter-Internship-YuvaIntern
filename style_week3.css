@@ -1,0 +1,392 @@
+/* =========================================================
+   Week 2: Responsive Styling & Layout (style.css)
+   Author: Boby Kumar Jaiswal | Web Development Winter Internship
+   ========================================================= */
+
+:root {
+  --primary: #1b365d;
+  --accent: #008080;
+  --accent-hover: #006666;
+  --bg-page: #f8fafc;
+  --bg-card: #ffffff;
+  --text-main: #1e293b;
+  --text-muted: #475569;
+  --border-light: #e2e8f0;
+  --radius: 10px;
+  --shadow: 0 4px 12px rgba(27, 54, 93, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+/* Header & Navigation */
+header {
+  background: linear-gradient(135deg, var(--primary), #24477a);
+  color: #ffffff;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+
+header h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+nav a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+}
+
+/* Main Container & Sections */
+main {
+  max-width: 1080px;
+  margin: 32px auto;
+  padding: 0 20px;
+}
+
+section {
+  background-color: var(--bg-card);
+  padding: 28px 32px;
+  margin-bottom: 28px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow);
+}
+
+h2 {
+  color: var(--primary);
+  font-size: 1.4rem;
+  margin-bottom: 18px;
+  padding-bottom: 8px;
+  border-bottom: 3px solid var(--accent);
+  display: inline-block;
+}
+
+/* About Section (Flexbox) */
+.about-wrap {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.about-wrap img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid var(--accent);
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+/* Skills List */
+#skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+}
+
+#skills li {
+  background-color: #eef6f6;
+  color: var(--primary);
+  border: 1px solid #b2dfdb;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+#skills li:hover {
+  background-color: var(--accent);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Projects Grid (3 Columns on Desktop/Laptop) */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+article.card {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: var(--radius);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+article.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(27, 54, 93, 0.14);
+  border-color: var(--accent);
+}
+
+article.card img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+article.card h3 {
+  color: var(--primary);
+  font-size: 1.08rem;
+}
+
+article.card p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+/* Contact Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 560px;
+}
+
+label {
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--primary);
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(0, 128, 128, 0.15);
+}
+
+button {
+  background-color: var(--accent);
+  color: #ffffff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.96rem;
+  font-weight: 600;
+  cursor: pointer;
+  width: fit-content;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-2px);
+}
+
+/* Footer */
+footer {
+  background-color: var(--primary);
+  color: #cbd5e1;
+  text-align: center;
+  padding: 18px 20px;
+  font-size: 0.9rem;
+}
+
+/* =========================================================
+   Responsive Media Queries (Tablet & Mobile Viewports)
+   Tested on iPhone SE (375x667) & Pixel 7 / Galaxy (412x915)
+   ========================================================= */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px 20px;
+    text-align: center;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .about-wrap {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* Stack project cards vertically on mobile */
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 420px) {
+  header h1 {
+    font-size: 1.25rem;
+  }
+
+  nav a {
+    font-size: 0.88rem;
+    padding: 6px 8px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
+
+
+/* =========================================================
+   Week 3 Additions: Dark Mode, Validation Feedback & Back-to-Top
+   ========================================================= */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.theme-btn {
+  background-color: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.theme-btn:hover {
+  background-color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* Dark Mode Theme Overrides */
+body.dark-mode {
+  --bg-page: #0f172a;
+  --bg-card: #1e293b;
+  --text-main: #f1f5f9;
+  --text-muted: #cbd5e1;
+  --border-light: #334155;
+}
+
+body.dark-mode h2,
+body.dark-mode article.card h3,
+body.dark-mode label {
+  color: #e2e8f0;
+}
+
+body.dark-mode article.card {
+  background-color: #0f172a;
+  border-color: #334155;
+}
+
+body.dark-mode #skills li {
+  background-color: #0f172a;
+  color: #5eead4;
+  border-color: #0f766e;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+  background-color: #0f172a;
+  color: #f1f5f9;
+  border-color: #475569;
+}
+
+/* Form Validation States */
+.input-error {
+  border-color: #dc2626 !important;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.18) !important;
+}
+
+.form-feedback {
+  font-size: 0.9rem;
+  font-weight: 600;
+  min-height: 22px;
+}
+
+.form-feedback.error {
+  color: #dc2626;
+}
+
+.form-feedback.success {
+  color: #15803d;
+}
+
+/* Back-to-Top Floating Button */
+#backToTop {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background-color: var(--accent);
+  color: #ffffff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  z-index: 200;
+}
+
+#backToTop.visible {
+  opacity: 1;
+  visibility: visible;
+}
